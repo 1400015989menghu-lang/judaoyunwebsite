@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #6C5CE7;
+  --color-primary-light: #A29BFE;
+  --color-primary-dark: #4A3DB5;
+  --color-dark: #1A1A2E;
+  --color-dark-alt: #16213E;
+  --color-dark-card: #2A2A4A;
+  --color-accent-green: #00B894;
+  --color-accent-pink: #FD79A8;
+  --color-accent-yellow: #FDCB6E;
+  --color-accent-blue: #74B9FF;
+  --color-accent-orange: #E17055;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: #2D3436;
+  background: #ffffff;
+}
+
+/* Markdown content styles */
+.prose h1 { font-size: 2rem; font-weight: 700; margin-top: 2rem; margin-bottom: 1rem; color: #1A1A2E; }
+.prose h2 { font-size: 1.5rem; font-weight: 700; margin-top: 1.75rem; margin-bottom: 0.75rem; color: #1A1A2E; border-bottom: 1px solid #EBEBF5; padding-bottom: 0.5rem; }
+.prose h3 { font-size: 1.25rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.5rem; color: #2D3436; }
+.prose p { margin-bottom: 1rem; line-height: 1.75; color: #636E72; }
+.prose ul, .prose ol { margin-bottom: 1rem; padding-left: 1.5rem; color: #636E72; }
+.prose li { margin-bottom: 0.25rem; line-height: 1.75; }
+.prose ul { list-style-type: disc; }
+.prose ol { list-style-type: decimal; }
+.prose code { background: #F0EDFF; color: #6C5CE7; padding: 0.15rem 0.4rem; border-radius: 0.25rem; font-size: 0.875rem; }
+.prose pre { background: #1A1A2E; color: #E8E8F0; padding: 1rem; border-radius: 0.5rem; overflow-x: auto; margin-bottom: 1rem; }
+.prose pre code { background: transparent; color: inherit; padding: 0; }
+.prose a { color: #6C5CE7; text-decoration: underline; }
+.prose a:hover { color: #4A3DB5; }
+.prose blockquote { border-left: 4px solid #6C5CE7; padding-left: 1rem; color: #636E72; font-style: italic; margin-bottom: 1rem; }
+.prose table { width: 100%; border-collapse: collapse; margin-bottom: 1rem; }
+.prose th, .prose td { border: 1px solid #EBEBF5; padding: 0.5rem 0.75rem; text-align: left; }
+.prose th { background: #F8F8FF; font-weight: 600; }
+.prose hr { border-color: #EBEBF5; margin: 2rem 0; }
